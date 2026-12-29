@@ -12,7 +12,6 @@ Teaching Computational Thinking and AI taught me to explain technical ideas clea
 | [CREA · Arte Interactivo](https://thiagocastillo.github.io/arte-interactivo/) | Interactive art activities for children | HTML, CSS, JavaScript |
 | [Bibliodatos](https://thiagocastillo.github.io/Clase-peques/) | Search, filter and sort 20,000+ anonymized library loans, as data detectives | JavaScript |
 | [Letra chica](https://thiagocastillo.github.io/LETRAchica/) | Installable detective game for groups, with narrated clues | JavaScript, Python, PWA |
-| [MC1 Study Guide](https://thiagocastillo.github.io/metodologia_cientifica_1/) | Study site with self-grading quizzes and local progress | JavaScript |
 
 ## Team work at UCU (private repositories)
 
